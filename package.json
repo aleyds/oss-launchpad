@@ -1,0 +1,16 @@
+{
+  "name": "oss-launchpad",
+  "version": "1.0.0",
+  "description": "Interactive open-source repository readiness checker and documentation generator built for MLH Global Hack Week: Open Source Week.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "keywords": [
+    "open-source",
+    "mlh",
+    "global-hack-week",
+    "readme-generator",
+    "repository-health"
+  ]
+}
